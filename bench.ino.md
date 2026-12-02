@@ -16,13 +16,14 @@
    SDA \-\> A4
 
  Five LEDs (each with its own 220-290 ohm resistor):  
-   Green    \-\> D2  (LED 1\)  
-   Yellow 1 \-\> D3  (LED 2\)  
-   Yellow 2 \-\> D5  (LED 3\)  
-   Yellow 3 \-\> D6  (LED 4\)  
-   Red      \-\> D4  (LED 5\)
+   Green    \-\> D2  (LED 1\)  Quiet
+   Yellow 1 \-\> D3  (LED 2\)  low avg
+   Yellow 2 \-\> D5  (LED 3\)  avg
+   Yellow 3 \-\> D6  (LED 4\)  high avg
+   Red      \-\> D4  (LED 5\)  loud
 
  NAME TRIGGERS (based on estimated dB, not speech recognition):
+
 
    JOHN:   76.0 through 79.0 for 3 seconds  
            Turns on LED 1 \+ LED 3 \+ LED 5\.
