@@ -15,7 +15,7 @@
    SCL \-\> A5  
    SDA \-\> A4
 
- Five LEDs (each with its own 220-280 ohm resistor):  
+ Five LEDs (each with its own 220-290 ohm resistor):  
    Green    \-\> D2  (LED 1\)  
    Yellow 1 \-\> D3  (LED 2\)  
    Yellow 2 \-\> D5  (LED 3\)  
