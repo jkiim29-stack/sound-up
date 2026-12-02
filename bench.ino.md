@@ -15,7 +15,7 @@
    SCL \-\> A5  
    SDA \-\> A4
 
- Five LEDs (each with its own 220-330 ohm resistor):  
+ Five LEDs (each with its own 220-280 ohm resistor):  
    Green    \-\> D2  (LED 1\)  
    Yellow 1 \-\> D3  (LED 2\)  
    Yellow 2 \-\> D5  (LED 3\)  
@@ -28,7 +28,7 @@
            Turns on LED 1 \+ LED 3 \+ LED 5\.
 
    ADEN:   84.0 through 89.0 for 3 seconds  
-           Turns on LED 2 \+ LED 4\.
+           Turns on LED 2 \+ LED 4\.   
 
    CARTER: 100.0 through 113.0 for 3 seconds  
            Shows CARTER and a smiley on the OLED.  
